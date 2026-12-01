@@ -1,20 +1,20 @@
 {
   "DailyTier": [
     ["Nightmare", "Snowblind", "Volcanic"],
-    ["Aetherblade", "Uncategorized", "ThaumanovaReactor"],
-    ["TwilightOasis", "Cliffside", "Chaos"],
-    ["Deepstone", "CaptainMaiTrinBoss", "SilentSurf"],
-    ["SolitaryThrone", "SolidOcean", "Nightmare"],
+    ["Aetherblade", "ThaumanovaReactor", "Uncategorized"],
+    ["Chaos", "Cliffside", "TwilightOasis"],
+    ["CaptainMaiTrinBoss", "Deepstone", "SilentSurf"],
+    ["Nightmare", "SolitaryThrone", "SolidOcean"],
     ["Chaos", "Uncategorized", "UrbanBattleground"],
-    ["SirensReef", "MoltenFurnace", "Deepstone"],
+    ["Deepstone", "MoltenFurnace", "SirensReef"],
     ["MoltenBoss", "TwilightOasis", "UndergroundFacility"],
-    ["Volcanic", "Swampland", "SilentSurf"],
-    ["LonelyTower", "ThaumanovaReactor", "AquaticRuins"],
-    ["UndergroundFacility", "UrbanBattleground", "SunquaPeak"],
+    ["SilentSurf", "Swampland", "Volcanic"],
+    ["AquaticRuins", "LonelyTower", "ThaumanovaReactor"],
+    ["SunquaPeak", "UndergroundFacility", "UrbanBattleground"],
     ["Aetherblade", "Chaos", "Nightmare"],
     ["Cliffside", "LonelyTower", "Kinfall"],
-    ["Swampland", "SolidOcean", "Deepstone"],
-    ["CaptainMaiTrinBoss", "ShatteredObservatory", "MoltenBoss"]
+    ["Deepstone", "SolidOcean", "Swampland"],
+    ["CaptainMaiTrinBoss", "MoltenBoss", "ShatteredObservatory"]
   ],
   "Recs": [
     [2, 37, 53],
@@ -33,13 +33,13 @@
     [16, 42, 62],
     [5, 47, 68]
   ],
-  "challengeMotes": [95, 96, 97, 98, 99, 100],
+  "challengeMotes": [94, 95, 96, 97, 98, 99, 100],
   "maps": {
     "Aetherblade": {
       "label": "Aetherblade Retreat",
       "short": "Aeth",
       "api": "aetherblade",
-      "scales": [14, 45, 65, 70, 92],
+      "scales": [14, 45, 65, 92],
       "id": 956,
       "localizedNames": {
         "en": "Aetherblade",
@@ -78,7 +78,7 @@
       "label": "Chaos",
       "short": "Chaos",
       "api": "chaos",
-      "scales": [13, 30, 38, 63, 88, 97],
+      "scales": [13, 30, 63, 88],
       "id": 1164,
       "localizedNames": {
         "en": "Chaos",
@@ -156,7 +156,7 @@
       "label": "Molten Furnace",
       "short": "MFurn",
       "api": "molten_furnace",
-      "scales": [9, 17, 39, 58, 83],
+      "scales": [9, 39, 58, 83],
       "id": 955,
       "localizedNames": {
         "en": "Molten Furnace",
@@ -313,7 +313,13 @@
       "short": "Uncat",
       "api": "uncategorized",
       "scales": [2, 36, 62, 79],
-      "id": 947
+      "id": 947,
+      "localizedNames": {
+        "en": "Uncategorized",
+        "fr": "Non classée",
+        "de": "Nicht kategorisiert",
+        "es": "Sin Clasificar"
+      }
     },
     "UndergroundFacility": {
       "label": "Underground Facility",
@@ -333,7 +339,13 @@
       "short": "Urban",
       "api": "urban_battleground",
       "scales": [4, 31, 57, 85],
-      "id": 950
+      "id": 950,
+      "localizedNames": {
+        "en": "Urban Battleground",
+        "fr": "Champ de bataille urbain",
+        "de": "Urbanes Schlachtfeld",
+        "es": "Campo de Batalla Urbano"
+      }
     },
     "Volcanic": {
       "label": "Volcanic",
